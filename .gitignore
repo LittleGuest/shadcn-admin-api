@@ -1,0 +1,4 @@
+/target
+/shadcn-admin.db
+/shadcn-admin.db-*
+.env
