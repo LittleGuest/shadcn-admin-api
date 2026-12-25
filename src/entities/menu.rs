@@ -22,6 +22,7 @@ pub struct Model {
     pub affix_tab: bool,
     pub hide_in_menu: bool,
     pub hide_children_in_menu: bool,
+    pub hide_sidebar: bool,
     pub hide_in_tab: bool,
     pub hide_in_breadcrumb: bool,
     pub ignore_access: bool,

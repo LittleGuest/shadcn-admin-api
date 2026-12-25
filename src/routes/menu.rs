@@ -34,6 +34,8 @@ struct MenuMeta {
     #[serde(skip_serializing_if = "Option::is_none")]
     hide_children_in_menu: Option<bool>,
     #[serde(skip_serializing_if = "Option::is_none")]
+    hide_sidebar: Option<bool>,
+    #[serde(skip_serializing_if = "Option::is_none")]
     hide_in_tab: Option<bool>,
     #[serde(skip_serializing_if = "Option::is_none")]
     hide_in_breadcrumb: Option<bool>,
@@ -133,6 +135,7 @@ fn build_tree(
                     affix_tab: truthy(item.affix_tab),
                     hide_in_menu: truthy(item.hide_in_menu),
                     hide_children_in_menu: truthy(item.hide_children_in_menu),
+                    hide_sidebar: truthy(item.hide_sidebar),
                     hide_in_tab: truthy(item.hide_in_tab),
                     hide_in_breadcrumb: truthy(item.hide_in_breadcrumb),
                     ignore_access: truthy(item.ignore_access),
