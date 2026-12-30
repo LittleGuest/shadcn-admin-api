@@ -1,5 +1,6 @@
 mod m20261214_000001_init;
 mod m20261225_000001_menu_hide_sidebar;
+mod m20261230_000001_menu_vben_preview;
 
 use sea_orm_migration::prelude::*;
 
@@ -11,6 +12,7 @@ impl MigratorTrait for Migrator {
         vec![
             Box::new(m20261214_000001_init::Migration),
             Box::new(m20261225_000001_menu_hide_sidebar::Migration),
+            Box::new(m20261230_000001_menu_vben_preview::Migration),
         ]
     }
 }
